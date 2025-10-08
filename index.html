@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basics of css </title>
+</head>
+<body>
+<h1> Basics OF CSS </h1>
+<h2>
+    Introduction 
+</h2>
+<img src="./htmlandcssdifference.png" alt="">
+<p>CSS stands for Cascading Style Sheets. The word “cascading” refers to the ability to override the default styles that browsers apply automatically to a webpage. </p>
+
+<p> For example, when we build a webpage using HTML and preview it on Chrome or any browser (using a live server extension), the browser renders a page with default styles — such as font type, text color, and background color.</p>
+
+<p> By applying CSS, we can override  these default settings and customize the appearance of the webpage according to our own design requirements. </p>
+<h2>
+    Main content 
+</h2>
+
+<p>CSS is just like the skin of our body — everyone has a different appearance (fair, brown, dark, etc.), and in the same way, CSS gives design and style to a plain HTML structure. </p>
+<p>Let’s look at the three main ways to add CSS to a webpage:</p>
+<ol>
+    <li>Inline Styling </li>
+    <p> The word “inline” itself says it — we add the style inside the same HTML tag using the style attribute.</p>
+    <img src="./inline.png" alt="">
+    <li>Internal styling </li>
+    <p>In this method, we write CSS inside the HTML file, usually within the style tag inside the head section.</p>
+    <img src="./internalcss.png" alt="">
+    <li> External  styling </li>
+<p>Here, we write CSS in separate file for example-style.css
+and link it to our HTML file using the link tag </p>
+<img src="./externalcss.png" alt="">
+<ul>
+    <li>It keeps the code clean and readable</li>
+    <li>Makes maintenance easier</li>
+    <li>Allows reusing styles across multiple pages</li>
+</ul>
+</ol>
+<h2> Priority order </h2>
+<p> When multiple styles are applied to the same element, the browser follows this priority rule:
+                       ➡️ Inline > Internal > External
+That means inline CSS will override internal and external styles if all are applied to the same element.</p>
+<h2> ID and class in CSS </h2>
+<p> Before styling elements, we often assign IDs and Classes to HTML elements. </p>
+<ul>
+    <li> <b> Class → </b>Think of it like a group of students in a class (many can share the same class name).</li>
+    <li><b> ID→ </b>  Like a student’s roll number or Aadhaar number — it must be unique</li>
+</ul>
+<h2>Priority Between Class and ID </h2>
+<p>If an element has both a class and an ID, and both apply styles to the same property, the ID style takes priority.
+
+➡️ ID > Class</p>
+<h2> Conclusion </h2>
+<p>CSS is the foundation of web design — it allows us to control how a webpage looks and feels.
+Using the right type of styling (preferably external CSS) and understanding selectors, IDs, and classes helps create clean, professional, and easy-to-maintain websites.</p>
+</body>
+</html>
